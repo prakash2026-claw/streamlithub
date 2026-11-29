@@ -43,7 +43,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clusteri
     with col1:
         st.subheader("📊 Clustering Models")
         st.write("Group data points based on feature similarities.")
-        st.link_button("Open Clustering App", "https://streamlit.app")
+        st.write("[Predict planets around distant stars](https://cluster-models-bpxk8zdtcqtyezzwizuwm3.streamlit.app/)")
 
     with col2:
         st.subheader("⚠️ Anomaly Detection")
