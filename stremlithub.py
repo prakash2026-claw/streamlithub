@@ -103,6 +103,6 @@ if selected_section == "✨ Show All Apps" or selected_section == "🤖 Core Mac
     with col8:
         st.subheader("⚡ Classification + Regression")
         st.write("Dual-purpose models executing multi-task predictions simultaneously.")
-        st.link_button("Open Joint ML App", "https://streamlit.app")
+        st.write("[Predict store island (clustering), tool type (classification), and price (regression)](https://multilableclassicml-8xp79eepkdo7mgcev4xmxn.streamlit.app/)")
 
     st.divider()
