@@ -73,7 +73,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "💬 Natural 
     with col5:
         st.subheader("📈 NLP (Regression)")
         st.write("Predict continuous values from text (e.g., essay grading scores).")
-        st.link_button("Open NLP Regression", "https://streamlit.app")
+        st.write("[Predict Popularity Score of Restaurant Dishes]https://nlpmodels-qifvkusydvegbbxocpfzdd.streamlit.app/)")
 
 
 
