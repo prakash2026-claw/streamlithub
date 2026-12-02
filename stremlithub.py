@@ -60,20 +60,22 @@ if selected_section == "✨ Show All Apps" or selected_section == "💬 Natural 
     col3, col4, col5 = st.columns(3)
 
     with col3:
+        st.subheader("🧠 NLP (Classification + Regression)")
+        st.write("Combined pipeline generating both labels and numeric scores from text inputs.")
+        st.write("[Predict Bacterial Activity and Intensity](https://multilablenlpml-nqkw3usmpytiwhygvhjmv6.streamlit.app/)")    
+
+    with col4:
         st.subheader("🏷️ NLP (Classification)")
         st.write("Text analysis tasks like sentiment detection or spam filtering.")
         st.write("[Predict AI Generated Text](https://nlpmodels-ata24gzcgrjkrilbdchams.streamlit.app/)")
         st.write("[Predict Item Category From Description(Russian Lanuguage)](https://nlpmodels-fixbdrlivnwktov2fz9lht.streamlit.app/)")
 
-    with col4:
+    with col5:
         st.subheader("📈 NLP (Regression)")
         st.write("Predict continuous values from text (e.g., essay grading scores).")
         st.link_button("Open NLP Regression", "https://streamlit.app")
 
-    with col5:
-        st.subheader("🧠 NLP (Classification + Regression)")
-        st.write("Combined pipeline generating both labels and numeric scores from text inputs.")
-        st.link_button("Open Hybrid NLP App", "https://streamlit.app")
+
 
     st.divider()
 
@@ -85,6 +87,11 @@ if selected_section == "✨ Show All Apps" or selected_section == "🤖 Core Mac
     col6, col7, col8 = st.columns(3)
 
     with col6:
+        st.subheader("⚡ Classification + Regression")
+        st.write("Dual-purpose models executing multi-task predictions simultaneously.")
+        st.write("[Predict store island (clustering), tool type (classification), and price (regression)](https://multilableclassicml-8xp79eepkdo7mgcev4xmxn.streamlit.app/)")    
+
+    with col7:
         st.subheader("🎯 Classification")
         st.write("Predict distinct categories and labels (e.g., Churn,Risk, Default prediction).")
         #st.link_button("Open Metabolic Risk App", "https://metabolic-risk-prediction-x4h7gs5mbur39jzxsuyvue.streamlit.app/")
@@ -92,7 +99,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "🤖 Core Mac
         st.write("[Predict Insurance Cross Selling](https://interactive-kaggle-model-eptw3t5d59mzbazywvzeqk.streamlit.app/)")
 
 
-    with col7:
+    with col8:
         st.subheader("📉 Regression")
         st.write("Predict numbers and continuous trends (e.g., Sales, Pricing forecast).")
         #st.link_button("Open 'Bank Operational Cost per month' App", "https://kaggle-models-pjf6kck2czs57f2t5be2ah.streamlit.app/")
@@ -100,9 +107,6 @@ if selected_section == "✨ Show All Apps" or selected_section == "🤖 Core Mac
         #st.link_button("Open 'Predict Satellite Position' App", "https://interactive-kaggle-models-2w8lgffwwyalwvkcb4egsg.streamlit.app/")
         st.write("[Predict Satellite Position](https://interactive-kaggle-models-2w8lgffwwyalwvkcb4egsg.streamlit.app/)")
 
-    with col8:
-        st.subheader("⚡ Classification + Regression")
-        st.write("Dual-purpose models executing multi-task predictions simultaneously.")
-        st.write("[Predict store island (clustering), tool type (classification), and price (regression)](https://multilableclassicml-8xp79eepkdo7mgcev4xmxn.streamlit.app/)")
+
 
     st.divider()
