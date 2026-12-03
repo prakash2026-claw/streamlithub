@@ -35,10 +35,10 @@ selected_section = st.sidebar.radio(
 )
 
 # ==========================================
-# SECTION 4: MultiModal AI Models
+# SECTION 1: MultiModal AI Models
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiModal AI Models":
-    st.header("🔍 4. MultiModal AI Models")
+    st.header("🔍 1. MultiModal AI Models")
     col1,  = st.columns(1)
 
     with col1:
@@ -49,10 +49,10 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiMod
     st.divider()
 
 # ==========================================
-# SECTION 1: Unsupervised Learning & Analytics
+# SECTION 2: Unsupervised Learning & Analytics
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clustering & Anomaly Detection":
-    st.header("🔍 1. Clustering & Anomaly Detection")
+    st.header("🔍 2. Clustering & Anomaly Detection")
     col1, col2 = st.columns(2)
 
     with col1:
@@ -68,10 +68,10 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clusteri
     st.divider()
 
 # ==========================================
-# SECTION 2: Natural Language Processing (NLP)
+# SECTION 3: Natural Language Processing (NLP)
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "💬 Natural Language Processing (NLP)":
-    st.header("💬 2. Natural Language Processing (NLP)")
+    st.header("💬 3. Natural Language Processing (NLP)")
     col3, col4, col5 = st.columns(3)
 
     with col3:
@@ -95,10 +95,10 @@ if selected_section == "✨ Show All Apps" or selected_section == "💬 Natural 
     st.divider()
 
 # ==========================================
-# SECTION 3: Standard Machine Learning
+# SECTION 4: Standard Machine Learning
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🤖 Core Machine Learning Applications":
-    st.header("🤖 3. Core Machine Learning Applications")
+    st.header("🤖 4. Core Machine Learning Applications")
     col6, col7, col8 = st.columns(3)
 
     with col6:
