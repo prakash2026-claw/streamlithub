@@ -44,7 +44,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiMod
     with col1:
         st.subheader("📊 MultiModal — Vision & NLP Fusion")
         # st.write("MultiModal — Vision & NLP Fusion")
-        st.write("[Predict how quickly a pet will be adopted by analyzing both profile photos and listing descriptions](https://mlkash-testspace2.hf.space/?logs=container&__theme=system&deep_link=geUudL4bZbM)")
+        st.write("[Predict how quickly a pet will be adopted by analyzing both profile photos and listing descriptions](https://mlkash-testspace2.hf.space/?logs=container&__theme=system&deep_link=u5nqkzxvWN0)")
 
     st.divider()
 
