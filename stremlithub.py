@@ -27,7 +27,7 @@ selected_section = st.sidebar.radio(
     "Choose a domain to view:",
     options=[
         "✨ Show All Apps",
-        "🔍 MultiModal AI Models",
+        "🔍 MultiModal, LLMs",
         "🔍 Clustering & Anomaly Detection",
         "💬 Natural Language Processing (NLP)",
         "🤖 Core Machine Learning Applications"
