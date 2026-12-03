@@ -27,11 +27,26 @@ selected_section = st.sidebar.radio(
     "Choose a domain to view:",
     options=[
         "✨ Show All Apps",
+        "🔍 MultiModal AI Models",
         "🔍 Clustering & Anomaly Detection",
         "💬 Natural Language Processing (NLP)",
         "🤖 Core Machine Learning Applications"
     ]
 )
+
+# ==========================================
+# SECTION 4: MultiModal AI Models
+# ==========================================
+if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiModal AI Models":
+    st.header("🔍 4. MultiModal AI Models")
+    col1,  = st.columns(1)
+
+    with col1:
+        st.subheader("📊 MultiModal AI Models")
+        st.write("MultiModal — Vision & NLP Fusion")
+        st.write("[Predict how quickly a pet will be adopted by analyzing both profile photos and listing descriptions](https://mlkash-testspace2.hf.space/?logs=container&__theme=system&deep_link=geUudL4bZbM)")
+
+    st.divider()
 
 # ==========================================
 # SECTION 1: Unsupervised Learning & Analytics
