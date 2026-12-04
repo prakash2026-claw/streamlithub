@@ -38,13 +38,13 @@ selected_section = st.sidebar.radio(
 # SECTION 1: MultiModal AI Models
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiModal, LLMs":
-    st.header("🔍 1. MultiModal, LLMs")
+    st.header("🔍 1. MultiModal, LLMs (hosted on Hugging Face")
     col1,  = st.columns(1)
 
     with col1:
         st.subheader("📊 MultiModal — Vision & NLP Fusion")
         # st.write("MultiModal — Vision & NLP Fusion")
-        st.write("[Predict how quickly a pet will be adopted by analyzing both profile photos and listing descriptions](https://mlkash-testspace2.hf.space/?logs=container&__theme=system&deep_link=u5nqkzxvWN0)")
+        st.write("[Predict how quickly a pet will be adopted by analyzing both profile photos and listing descriptions](https://mlkash-pet-adoption.hf.space/?logs=container&__theme=system&deep_link=v8QG3BFTXHY)")
 
     st.divider()
 
