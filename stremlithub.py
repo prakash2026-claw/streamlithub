@@ -39,12 +39,18 @@ selected_section = st.sidebar.radio(
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiModal, LLMs":
     st.header("🔍 1. MultiModal, LLMs (hosted on Hugging Face)")
-    col1,  = st.columns(1)
+    col1,col2  = st.columns(1)
 
     with col1:
         st.subheader("📊 MultiModal — Vision & NLP Fusion")
         # st.write("MultiModal — Vision & NLP Fusion")
         st.write("[Predict 'Pet Adoption Speed', 'Fire Accident smoke','Garbage on desk'](https://huggingface.co/spaces/mlkash/prakash_multi_modal_hub)")
+
+    with col2:
+        st.subheader("⚠️ Mulit-Lingual Language Models for NLP")
+        # st.write("Identify outliers, fraud, and unusual patterns in your datasets.")
+        st.write("[Predict 'Ratings from Review', 'User Age range from his Tweet', 'Thai Sentiment analysis'](https://huggingface.co/spaces/mlkash/prakash_multi_lingual_lm_hub)")    
+    
 
     st.divider()
 
