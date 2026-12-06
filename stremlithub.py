@@ -69,7 +69,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clusteri
     with col2:
         st.subheader("⚠️ Anomaly Detection")
         st.write("Identify outliers, fraud, and unusual patterns in your datasets.")
-        st.write("[Predict Anomaly in Electric Generators](https://anomaly-models-yu2agjtx8arhmgfudhkcwq.streamlit.app/)")
+        st.write("[Predict Anomaly in Electric Generators (Sensor data)](https://anomaly-models-yu2agjtx8arhmgfudhkcwq.streamlit.app/)")
 
     st.divider()
 
