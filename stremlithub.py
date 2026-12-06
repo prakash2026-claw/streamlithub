@@ -38,7 +38,7 @@ selected_section = st.sidebar.radio(
 # SECTION 1: MultiModal AI Models
 # ==========================================
 if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiModal, LLMs":
-    st.header("🔍 1. MultiModal, LLMs (hosted on Hugging Face)")
+    st.header("🔍 1. MultiModal, LLMs (hosted on Hugging Face,Trained on Kaggle GPUs)")
     col1,col2  = st.columns(2)
 
     with col1:
