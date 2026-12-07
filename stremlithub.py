@@ -65,6 +65,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clusteri
         st.subheader("📊 Clustering Models")
         st.write("Group data points based on feature similarities.")
         st.write("[Predict planets around distant stars](https://cluster-models-bpxk8zdtcqtyezzwizuwm3.streamlit.app/)")
+        st.write("[Predict clusters of elite football players, based on their tactical strengths](https://cluster-models-iazhi6jbtfbcrdzfnbzr47.streamlit.app/)")
 
     with col2:
         st.subheader("⚠️ Anomaly Detection")
