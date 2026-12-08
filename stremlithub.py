@@ -64,13 +64,13 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 Clusteri
     with col1:
         st.subheader("📊 Clustering Models")
         st.write("Group data points based on feature similarities.")
-        st.write("[Predict planets around distant stars](https://cluster-models-bpxk8zdtcqtyezzwizuwm3.streamlit.app/)")
+        st.write("[Predict planets around distant stars (1000 features)](https://cluster-models-bpxk8zdtcqtyezzwizuwm3.streamlit.app/)")
         st.write("[Predict clusters of elite football players, based on their tactical strengths](https://cluster-models-iazhi6jbtfbcrdzfnbzr47.streamlit.app/)")
 
     with col2:
         st.subheader("⚠️ Anomaly Detection")
         st.write("Identify outliers, fraud, and unusual patterns in your datasets.")
-        st.write("[Predict Anomaly in Electric Generators (Sensor data)](https://anomaly-models-yu2agjtx8arhmgfudhkcwq.streamlit.app/)")
+        st.write("[Predict Anomaly in Electric Generators (Sensor data,200 features)](https://anomaly-models-yu2agjtx8arhmgfudhkcwq.streamlit.app/)")
 
     st.divider()
 
