@@ -44,12 +44,21 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiMod
     with col1:
         st.subheader("📊 MultiModal — Vision & NLP Fusion")
         # st.write("MultiModal — Vision & NLP Fusion")
-        st.write("[Predict 'Pet Adoption Speed', 'Fire Accident smoke','Garbage on desk','Object on the Ground from Satellite Image'](https://huggingface.co/spaces/mlkash/prakash_multi_modal_hub)")
+        st.write("[visit apps page to test.](https://huggingface.co/spaces/mlkash/prakash_multi_modal_hub)")
+        st.write("-Predict 'Pet Adoption Speed'")
+        st.write("-Detect 'Fire Accident smoke'")
+        st.write("-Detect 'Garbage on desk'")
+        st.write("-Detect 'Object on the Ground from Satellite Image'")
 
     with col2:
         st.subheader("⚠️ Mulit-Lingual Language Models for NLP")
         # st.write("Identify outliers, fraud, and unusual patterns in your datasets.")
-        st.write("[Predict 'Ratings from Review', 'User Age range from his Tweet', 'Thai Sentiment analysis'](https://huggingface.co/spaces/mlkash/prakash_multi_lingual_lm_hub)")    
+        st.write("[visit apps page to test.](https://huggingface.co/spaces/mlkash/prakash_multi_lingual_lm_hub)")
+        # st.write("[Predict 'Ratings from Review', 'User Age range from his Tweet', 'Thai Sentiment analysis'](https://huggingface.co/spaces/mlkash/prakash_multi_lingual_lm_hub)")  
+        st.write("-Detect 'LLM Prompt Attack Type'")
+        st.write("-Predict 'Ratings from Review'")
+        st.write("-Predict 'User Age range from their Tweet'")
+        st.write("-Thai Sentiment analysis")        
     
 
     st.divider()
