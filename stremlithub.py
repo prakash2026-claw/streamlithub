@@ -45,10 +45,11 @@ if selected_section == "✨ Show All Apps" or selected_section == "🔍 MultiMod
         st.subheader("📊 MultiModal — Vision & NLP Fusion")
         # st.write("MultiModal — Vision & NLP Fusion")
         st.write("[visit apps page to test.](https://huggingface.co/spaces/mlkash/prakash_multi_modal_hub)")
+        st.write("-Detect 'Object on the Ground from Satellite Image'")        
         st.write("-Predict 'Pet Adoption Speed'")
         st.write("-Detect 'Fire Accident smoke'")
         st.write("-Detect 'Garbage on desk'")
-        st.write("-Detect 'Object on the Ground from Satellite Image'")
+
 
     with col2:
         st.subheader("⚠️ Mulit-Lingual Language Models for NLP")
