@@ -91,6 +91,7 @@ if selected_section == "✨ Show All Apps" or selected_section == "💬 Natural 
         st.write("Text analysis tasks like sentiment detection or spam filtering.")
         st.write("[Predict AI Generated Text](https://nlpmodels-ata24gzcgrjkrilbdchams.streamlit.app/)")
         st.write("[Predict Item Category From Description(Russian Lanuguage)](https://nlpmodels-fixbdrlivnwktov2fz9lht.streamlit.app/)")
+        st.write("[Detect LLM Prompt Attack type](https://nlpmodels-nmqhqfsp5l2ttsbuu7bqnd.streamlit.app/)")
 
     with col5:
         st.subheader("📈 NLP (Regression)")
